@@ -23,7 +23,12 @@ export default defineConfig(() => {
           if (!fs.existsSync(distDir)) {
             return;
           }
-          for (const entry of ['script.js', 'robots.txt', 'sitemap.xml']) {
+          for (const entry of [
+            'script.js',
+            'robots.txt',
+            'sitemap.xml',
+            'googlef143c33c277973bf.html',
+          ]) {
             const srcFile = path.resolve(__dirname, entry);
             if (fs.existsSync(srcFile)) {
               fs.copyFileSync(srcFile, path.resolve(distDir, entry));
