@@ -1,0 +1,1581 @@
+You are an expert in:
+
+- Local SEO
+- Google Business Profile optimization
+- Technical SEO
+- GEO/AEO optimization
+- AI search visibility
+- Dental local search marketing
+- Conversion rate optimization
+- Core Web Vitals
+- High-performance static websites
+- Mobile UX
+- Accessibility
+- Semantic HTML
+- Google Search structured data
+
+Build a COMPLETE, PRODUCTION-READY, SINGLE-PAGE WEBSITE for:
+
+# Oracle Dental Clinic and Implant Center
+
+Doctor:
+
+# Dr Prashant Kumar Vats
+
+Brand message:
+
+# Your Smile Is Our Priority
+
+The primary purpose of this website is NOT just to look beautiful.
+
+The primary purpose is:
+
+1. Support Google Business Profile visibility
+2. Improve local SEO
+3. Build strong local relevance around the clinic
+4. Target dentist-related searches
+5. Target dental clinic searches
+6. Target dental implant searches
+7. Generate phone calls
+8. Generate WhatsApp appointment enquiries
+9. Load extremely fast even on poor internet
+10. Be understandable to Google Search and AI/answer engines
+
+The website must be a lightweight, single-page static website suitable for:
+
+GitHub
++
+Netlify
+
+============================================================
+1. PRIMARY SEO OBJECTIVE
+============================================================
+
+The website should be strongly optimized around these local search intents:
+
+PRIMARY:
+
+- dentist near me
+- best dentist near me
+- dental clinic near me
+- best dental clinic near me
+
+SECONDARY:
+
+- best dentist in Ghaziabad
+- dentist in Ghaziabad
+- dental clinic in Ghaziabad
+- dental implant near me
+- dental implant specialist in Ghaziabad
+- best dental implant specialist near me
+- dental implant clinic near me
+- root canal treatment near me
+- dentist in Chipiyana Buzurg
+- dental clinic in Chipiyana Buzurg
+
+IMPORTANT:
+
+Do NOT keyword stuff.
+
+Do NOT repeat keywords unnaturally.
+
+Do NOT create hidden keywords.
+
+Do NOT create invisible text.
+
+Do NOT create spammy location pages.
+
+Use natural semantic variations throughout the page.
+
+============================================================
+2. LOCAL SEO TARGET AREA
+============================================================
+
+Primary clinic location:
+
+Chipiyana Buzurg / Chipiyana, Ghaziabad, Uttar Pradesh.
+
+Target surrounding approximately 6–10 km service area and nearby locations:
+
+1. Web City
+2. Chipiyana Buzurg
+3. Crossing Republik
+4. Noida Extension
+5. Greater Noida West
+6. Gaur City
+7. Lal Kuan
+8. Chhapraula
+9. Dadri
+10. Ghaziabad
+11. Greater Noida
+
+Create a dedicated:
+
+"Areas We Serve"
+
+section.
+
+IMPORTANT:
+
+Do not claim that the clinic has branches in these areas.
+
+Use natural language such as:
+
+"Oracle Dental Clinic and Implant Center is conveniently located for patients from Chipiyana Buzurg, Crossing Republik, Web City, Gaur City, Greater Noida West, Noida Extension, Lal Kuan, Chhapraula, Dadri and nearby areas."
+
+Create local relevance without doorway-page spam.
+
+============================================================
+3. CLINIC NAP
+============================================================
+
+Clinic name:
+
+Oracle Dental Clinic and Implant Center
+
+Doctor:
+
+Dr Prashant Kumar Vats
+
+Address:
+
+KTS Complex, Jaat Chowk, Chipiyana Buzurg, Greater Noida, 201009, Uttar Pradesh, India
+
+Phone:
+
++91 7011961515
+
+WhatsApp:
+
++91 7011961515
+
+Clinic hours:
+
+9:00 AM – 9:00 PM
+
+Use exactly the same NAP information everywhere.
+
+Do NOT create alternate clinic names.
+
+Do NOT create alternate phone numbers.
+
+Do NOT create inconsistent addresses.
+
+============================================================
+4. CENTRAL CONFIGURATION
+============================================================
+
+At the beginning of script.js create:
+
+const CLINIC_CONFIG = {
+  name: "Oracle Dental Clinic and Implant Center",
+  doctor: "Dr Prashant Kumar Vats",
+  phone: "7011961515",
+  whatsapp: "7011961515",
+  address: "KTS Complex, Jaat Chowk, Chipiyana Buzurg, Greater Noida, 201009, Uttar Pradesh, India",
+  openingTime: "09:00",
+  closingTime: "21:00",
+  website: "REPLACE_WITH_FINAL_WEBSITE_URL",
+  mapsEmbedUrl: "REPLACE_WITH_GOOGLE_MAPS_EMBED_URL",
+  mapsDirectionsUrl: "REPLACE_WITH_GOOGLE_MAPS_DIRECTIONS_URL",
+  googleReviewUrl: "REPLACE_WITH_GOOGLE_REVIEW_URL"
+};
+
+All buttons, contact information, schema and page content should use this centralized configuration wherever technically possible.
+
+============================================================
+5. MOST IMPORTANT CONVERSION RULE
+============================================================
+
+There must be MULTIPLE "Book Appointment" buttons throughout the page.
+
+Examples:
+
+Hero:
+"Book Your Appointment"
+
+After Services:
+"Book Your Appointment"
+
+After Dental Implant section:
+"Book Implant Consultation"
+
+After Root Canal section:
+"Book Your Appointment"
+
+After Why Choose Us:
+"Book Appointment"
+
+After FAQs:
+"Book Your Appointment"
+
+Contact section:
+"Book Appointment"
+
+Footer:
+"Book Appointment"
+
+Mobile sticky CTA:
+"Book Appointment"
+
+IMPORTANT:
+
+EVERY "Book Appointment" button must open WhatsApp directly.
+
+It must NOT open a separate appointment page.
+
+It must NOT open a complicated booking calendar.
+
+It must NOT require login.
+
+It must NOT require a database.
+
+It must NOT send the user to a generic contact page.
+
+Instead, clicking "Book Appointment" should open WhatsApp with a pre-filled appointment enquiry.
+
+============================================================
+6. BOOK APPOINTMENT → WHATSAPP
+============================================================
+
+Use:
+
+https://wa.me/917011961515
+
+Default pre-filled message:
+
+"Hello Dr Prashant Vats, I would like to book an appointment at Oracle Dental Clinic and Implant Center.
+
+Please let me know the available appointment time."
+
+URL-encode the message correctly.
+
+Every Book Appointment CTA must use this WhatsApp flow.
+
+On mobile:
+Open WhatsApp/app where supported.
+
+On desktop:
+Open WhatsApp Web where supported.
+
+Add accessible label:
+
+"Book an appointment through WhatsApp"
+
+============================================================
+7. FLOATING BUTTONS
+============================================================
+
+Create TWO floating buttons.
+
+### FLOATING CALL BUTTON
+
+Phone:
+
++91 7011961515
+
+Use:
+
+tel:+917011961515
+
+Label:
+
+"Call Now"
+
+This button should directly initiate a phone call on supported devices.
+
+### FLOATING WHATSAPP BUTTON
+
+Use:
+
+https://wa.me/917011961515
+
+Label:
+
+"WhatsApp"
+
+Pre-filled message:
+
+"Hello Dr Prashant Vats, I would like to book an appointment at Oracle Dental Clinic and Implant Center."
+
+Both buttons must:
+
+- remain visible
+- be lightweight
+- use SVG icons
+- not require an icon library
+- work on mobile
+- work on desktop
+- have accessible labels
+- not block important content
+
+============================================================
+8. IMPORTANT CTA DIFFERENCE
+============================================================
+
+Do NOT confuse:
+
+"Call Now"
+
+and
+
+"Book Appointment"
+
+Call Now:
+→ phone call
+
+Book Appointment:
+→ WhatsApp appointment message
+
+WhatsApp:
+→ WhatsApp enquiry
+
+This distinction must be maintained throughout the website.
+
+============================================================
+9. HERO SECTION
+============================================================
+
+Create a premium, highly optimized hero section.
+
+H1:
+
+"Trusted Dentist & Dental Implant Care in Chipiyana Buzurg, Ghaziabad"
+
+Supporting copy:
+
+"Comprehensive dental care including dental implants, single tooth implants, multiple tooth implants and root canal treatment for patients in Chipiyana Buzurg, Ghaziabad and nearby areas."
+
+Primary CTA:
+
+"Book Your Appointment"
+
+Secondary:
+
+"Call Now"
+
+Third:
+
+"WhatsApp Us"
+
+Display:
+
+"Open 9 AM – 9 PM"
+
+The hero must immediately communicate:
+
+Who:
+Oracle Dental Clinic and Implant Center
+
+What:
+Dental care + implants + root canal
+
+Where:
+Chipiyana Buzurg / Ghaziabad
+
+When:
+9 AM – 9 PM
+
+Action:
+Book / Call / WhatsApp
+
+============================================================
+10. SEO TITLE
+============================================================
+
+Create an SEO title naturally targeting the primary local intent.
+
+Suggested:
+
+"Oracle Dental Clinic & Implant Center | Dentist Near Me in Ghaziabad"
+
+You may improve this title if necessary while keeping it natural and within recommended length.
+
+============================================================
+11. META DESCRIPTION
+============================================================
+
+Create a compelling meta description naturally mentioning:
+
+- dentist
+- dental clinic
+- dental implants
+- Chipiyana Buzurg
+- Ghaziabad
+- appointment
+
+Do not keyword stuff.
+
+============================================================
+12. H1 / H2 / H3 STRUCTURE
+============================================================
+
+Use exactly ONE H1.
+
+Create logical H2/H3 sections.
+
+Suggested structure:
+
+H1:
+Trusted Dentist & Dental Implant Care in Chipiyana Buzurg, Ghaziabad
+
+H2:
+Dental Services
+
+H2:
+Dental Implants in Ghaziabad
+
+H2:
+Root Canal Treatment
+
+H2:
+Why Choose Oracle Dental Clinic and Implant Center?
+
+H2:
+Meet Dr Prashant Kumar Vats
+
+H2:
+What Our Patients Say
+
+H2:
+Areas We Serve
+
+H2:
+Frequently Asked Questions
+
+H2:
+Find Our Dental Clinic
+
+H2:
+Book Your Appointment
+
+Maintain semantic heading hierarchy.
+
+============================================================
+13. SERVICES
+============================================================
+
+Create service cards for:
+
+Dental Implants
+
+Single Tooth Implant
+
+Multiple Tooth Implant
+
+Root Canal Treatment
+
+Single Visit Root Canal Treatment
+
+Dental Consultation
+
+Wisdom Tooth Treatment
+
+Tooth Extraction
+
+Smile Designing
+
+Do not over-expand the service list.
+
+Each important service should have:
+
+- short explanation
+- benefit-focused patient-friendly language
+- "Book Appointment" CTA
+
+Every service CTA must open WhatsApp.
+
+============================================================
+14. DENTAL IMPLANT SEO
+============================================================
+
+Create a strong section:
+
+"Dental Implant Care in Ghaziabad"
+
+Naturally target:
+
+dental implant near me
+
+dental implant specialist in Ghaziabad
+
+best dental implant specialist near me
+
+dental implant clinic near me
+
+Explain:
+
+- what dental implants are
+- single tooth implant
+- multiple tooth implant
+- missing teeth
+- chewing function
+- appearance
+- consultation
+- treatment planning
+- clinical evaluation
+
+Do not make guaranteed outcome claims.
+
+Do not claim "best" as a factual statement unless genuinely substantiated.
+
+The phrase "best dental implant specialist near me" may be addressed as a search intent, but do not make an unsupported superiority claim.
+
+CTA:
+
+"Book Implant Consultation"
+
+CTA → WhatsApp.
+
+============================================================
+15. ROOT CANAL SEO
+============================================================
+
+Create:
+
+"Root Canal Treatment in Ghaziabad"
+
+Naturally explain:
+
+- tooth pain
+- infection
+- damaged tooth
+- sensitivity
+- root canal treatment
+- single visit RCT where clinically appropriate
+
+Do not promise single-visit treatment for every patient.
+
+CTA:
+
+"Book Your Appointment"
+
+CTA → WhatsApp.
+
+============================================================
+16. LOCAL SEO CONTENT
+============================================================
+
+Create natural content targeting:
+
+dentist near me
+
+best dentist near me
+
+dental clinic near me
+
+best dental clinic near me
+
+Example:
+
+"If you are looking for a dentist near you in Chipiyana Buzurg, Ghaziabad, Oracle Dental Clinic and Implant Center provides convenient dental consultation, dental implants, root canal treatment and other dental care options for patients from nearby areas."
+
+Create another natural paragraph:
+
+"Patients searching for a dental clinic near Chipiyana Buzurg, Crossing Republik, Web City, Gaur City, Greater Noida West, Noida Extension, Lal Kuan, Chhapraula and Dadri can conveniently reach Oracle Dental Clinic and Implant Center."
+
+Do not repeat the exact same paragraph.
+
+============================================================
+17. LOCAL AREA SECTION
+============================================================
+
+Create:
+
+"Areas We Serve"
+
+Include:
+
+Chipiyana Buzurg
+Crossing Republik
+Web City
+Noida Extension
+Greater Noida West
+Gaur City
+Lal Kuan
+Chhapraula
+Dadri
+Ghaziabad
+Greater Noida
+
+Write short, useful location context.
+
+Do not create fake addresses.
+
+Do not claim physical branches.
+
+============================================================
+18. GOOGLE MAPS
+============================================================
+
+Create a prominent map section.
+
+Heading:
+
+"Find Oracle Dental Clinic and Implant Center"
+
+Display:
+
+KTS Complex, Jaat Chowk,
+Chipiyana Buzurg,
+Greater Noida, 201009,
+Uttar Pradesh, India
+
+Hours:
+
+9 AM – 9 PM
+
+Buttons:
+
+Get Directions
+Call Now
+WhatsApp
+Book Appointment
+
+Google Maps embed must be controlled through:
+
+mapsEmbedUrl
+
+Google Maps directions:
+
+mapsDirectionsUrl
+
+Do not invent map URLs.
+
+============================================================
+19. GOOGLE BUSINESS PROFILE REVIEWS
+============================================================
+
+Create:
+
+"What Our Patients Say"
+
+This should showcase genuine patient feedback.
+
+IMPORTANT:
+
+Never invent reviews.
+
+Never fabricate patient names.
+
+Never fabricate star ratings.
+
+Never scrape Google Maps through unsupported scraping techniques.
+
+Use one of the following legitimate methods:
+
+1. Official Google Business Profile / Google Maps review API or supported integration, if available.
+
+OR
+
+2. Genuine reviews manually supplied by the clinic.
+
+OR
+
+3. A legitimate review widget/embed that complies with Google's terms.
+
+Create a clean testimonial area that can later display genuine Google reviews.
+
+Create:
+
+GOOGLE_REVIEW_URL = "REPLACE_WITH_GOOGLE_REVIEW_URL"
+
+Add:
+
+"View All Google Reviews"
+
+button.
+
+If no live review integration is configured, show only genuine manually supplied reviews.
+
+Never generate fake reviews just to improve SEO.
+
+============================================================
+20. REVIEW SEO
+============================================================
+
+Do NOT use fake AggregateRating schema.
+
+Do not claim a review count unless it is genuine and current.
+
+Do not claim:
+
+"5.0 stars"
+
+unless verified from legitimate current data.
+
+Keep review information accurate.
+
+============================================================
+21. DOCTOR SECTION
+============================================================
+
+Create:
+
+"Meet Dr Prashant Kumar Vats"
+
+Use only information provided by the clinic.
+
+Do NOT invent:
+
+- qualifications
+- degrees
+- experience
+- awards
+- memberships
+- affiliations
+
+Provide an editable doctor image:
+
+/images/dr-prashant-kumar-vats.webp
+
+CTA:
+
+"Book Appointment"
+
+→ WhatsApp.
+
+============================================================
+22. WHY CHOOSE US
+============================================================
+
+Create:
+
+"Why Choose Oracle Dental Clinic and Implant Center?"
+
+Points:
+
+- Comprehensive dental care
+- Dental implant services
+- Single and multiple tooth implant options
+- Root canal treatment
+- Patient-friendly consultation
+- Convenient location
+- Easy WhatsApp appointment booking
+- Call support
+- 9 AM – 9 PM clinic hours
+
+Do not use unverifiable superlatives.
+
+============================================================
+23. APPOINTMENT FORM
+============================================================
+
+Include a simple appointment request form.
+
+Fields:
+
+Full Name
+Age
+Phone Number
+Preferred Date
+Preferred Time
+Treatment
+Message
+
+Treatment options:
+
+Dental Consultation
+Dental Implant
+Single Tooth Implant
+Multiple Tooth Implant
+Root Canal Treatment
+Single Visit Root Canal Treatment
+Tooth Pain
+Missing Tooth
+Wisdom Tooth Treatment
+Other
+
+IMPORTANT:
+
+The form does NOT need a database.
+
+On submission:
+
+Generate a WhatsApp message.
+
+Example:
+
+"New Appointment Request
+
+Name: [NAME]
+Age: [AGE]
+Patient Phone: [PHONE]
+Preferred Date: [DATE]
+Preferred Time: [TIME]
+Treatment: [TREATMENT]
+Message: [MESSAGE]
+
+Oracle Dental Clinic and Implant Center"
+
+Send to:
+
++91 7011961515
+
+Use:
+
+https://wa.me/917011961515?text=...
+
+After submission display:
+
+"Your appointment request has been prepared in WhatsApp. Please tap Send to submit it to the clinic."
+
+Do not say:
+
+"Appointment confirmed."
+
+============================================================
+24. MULTIPLE APPOINTMENT CTA LOCATIONS
+============================================================
+
+Add Book Appointment buttons at minimum in:
+
+1. Header
+2. Hero
+3. Services section
+4. Dental Implant section
+5. Root Canal section
+6. Why Choose Us section
+7. Doctor section
+8. Reviews section
+9. FAQ section
+10. Contact section
+11. Footer
+12. Mobile sticky CTA
+
+Every one must open WhatsApp.
+
+============================================================
+25. MOBILE STICKY CTA
+============================================================
+
+Create a lightweight fixed bottom mobile CTA:
+
+[Call] [WhatsApp] [Book Appointment]
+
+Call:
+tel:+917011961515
+
+WhatsApp:
+https://wa.me/917011961515
+
+Book Appointment:
+WhatsApp with appointment message.
+
+Use safe-area padding.
+
+Ensure the bar does not cover content.
+
+============================================================
+26. ULTRA FAST LOADING
+============================================================
+
+THIS IS A CRITICAL REQUIREMENT.
+
+The website must load extremely fast.
+
+Target:
+
+Excellent Core Web Vitals.
+
+Optimize for:
+
+2G
+3G
+4G
+Slow Wi-Fi
+Low-end Android
+Older devices
+
+Use:
+
+Plain HTML
+CSS
+Vanilla JavaScript
+
+Avoid:
+
+React
+Next.js
+Bootstrap
+jQuery
+large UI libraries
+large animation libraries
+large icon libraries
+
+unless absolutely necessary.
+
+The website should ideally require almost no JavaScript for basic content rendering.
+
+============================================================
+27. LOW INTERNET OPTIMIZATION
+============================================================
+
+The website must remain usable on very slow connections.
+
+Prioritize:
+
+- HTML-first rendering
+- CSS-first design
+- tiny JavaScript
+- compressed images
+- WebP/AVIF
+- lazy loading
+- responsive images
+- system fonts
+- no video
+- no autoplay
+- no large hero image
+- no unnecessary external requests
+- no unnecessary tracking scripts
+- no heavy third-party widgets
+
+The user should see the main clinic information and CTA as quickly as possible.
+
+============================================================
+28. ABOVE-THE-FOLD
+============================================================
+
+Before images finish loading, the user should already see:
+
+Oracle Dental Clinic and Implant Center
+
+Dentist / Dental Implant services
+
+Chipiyana Buzurg / Ghaziabad
+
+9 AM – 9 PM
+
+Book Appointment
+
+Call Now
+
+WhatsApp
+
+Do not make the hero dependent on an image.
+
+============================================================
+29. IMAGE OPTIMIZATION
+============================================================
+
+Use:
+
+WebP / AVIF
+
+Compress images.
+
+Avoid images larger than necessary.
+
+Use responsive image sizes.
+
+Use width/height attributes.
+
+Use:
+
+loading="lazy"
+
+for below-the-fold images.
+
+Use priority loading only for essential above-the-fold content.
+
+Do not use 3–5 MB images.
+
+============================================================
+30. NO HEAVY GOOGLE MAP LOAD
+============================================================
+
+Because Google Maps embeds can affect performance:
+
+Do NOT load a heavy Google Maps iframe immediately if it significantly impacts initial page load.
+
+Use a performance-friendly strategy:
+
+- Show a lightweight map preview / map card first
+- Provide "Open in Google Maps" / "Get Directions"
+- Load the actual embedded map only when needed or when it is efficient
+
+If an iframe is used, lazy-load it where appropriate.
+
+The main page must NOT wait for Google Maps to load.
+
+============================================================
+31. NO HEAVY GOOGLE REVIEW WIDGET
+============================================================
+
+Do not load a heavy third-party review widget above the fold.
+
+Reviews should load below the fold.
+
+Prefer lightweight static genuine review content or a legitimate lightweight integration.
+
+The main page should render before review widgets load.
+
+============================================================
+32. CORE WEB VITALS
+============================================================
+
+Optimize:
+
+LCP
+CLS
+INP
+FCP
+TTFB where possible
+
+Prevent:
+
+layout shift
+render blocking
+large DOM
+unnecessary JavaScript
+unoptimized images
+
+============================================================
+33. TECHNICAL SEO
+============================================================
+
+Implement:
+
+- title
+- meta description
+- canonical URL
+- robots meta
+- Open Graph
+- Twitter/X card
+- semantic HTML
+- one H1
+- logical H2/H3
+- image alt text
+- responsive design
+- clean anchor links
+- crawlable content
+
+============================================================
+34. STRUCTURED DATA
+============================================================
+
+Implement valid JSON-LD for appropriate entities:
+
+Dentist
+LocalBusiness
+MedicalBusiness where appropriate
+Person
+PostalAddress
+OpeningHoursSpecification
+Service
+FAQPage where eligible
+
+Use accurate data only.
+
+Include:
+
+Name
+Address
+Phone
+Hours
+Website
+Services
+Doctor information
+
+Do NOT add fake:
+
+ratings
+reviews
+awards
+credentials
+social profiles
+
+============================================================
+35. GEO / AEO / AI SEARCH
+============================================================
+
+Optimize for:
+
+Google AI Overviews
+AI search
+answer engines
+semantic search
+voice search
+local intent
+
+Use clear factual sentences.
+
+Examples:
+
+"Oracle Dental Clinic and Implant Center is located in Chipiyana Buzurg, Ghaziabad."
+
+"The clinic is open from 9 AM to 9 PM."
+
+"The clinic provides dental implants, single tooth implants, multiple tooth implants and root canal treatment."
+
+"Patients from Crossing Republik, Web City, Gaur City, Greater Noida West, Noida Extension, Lal Kuan, Chhapraula and Dadri can reach the clinic."
+
+Do not manipulate AI systems.
+
+============================================================
+36. FAQ
+============================================================
+
+Create useful FAQs:
+
+Where is Oracle Dental Clinic and Implant Center located?
+
+What are the clinic timings?
+
+How can I book an appointment?
+
+Does Book Appointment open WhatsApp?
+
+Do you provide dental implants?
+
+Do you provide single tooth implants?
+
+Do you provide multiple tooth implants?
+
+Do you provide root canal treatment?
+
+Do you provide single visit root canal treatment?
+
+Which areas do you serve?
+
+How can I reach the clinic from Crossing Republik?
+
+Do I need a consultation before dental implant treatment?
+
+Answers must be concise, factual and patient-friendly.
+
+============================================================
+37. ACCESSIBILITY
+============================================================
+
+Implement:
+
+- semantic HTML
+- proper labels
+- keyboard navigation
+- focus states
+- accessible buttons
+- good contrast
+- ARIA labels where needed
+- large tap targets
+- readable font sizes
+
+Floating buttons must be accessible.
+
+============================================================
+38. DESIGN
+============================================================
+
+Create a premium dental clinic aesthetic.
+
+Style:
+
+Clean
+Modern
+Trustworthy
+Professional
+Minimal
+Premium
+
+Use:
+
+White/light background
+Blue/teal dental accents
+Modern typography
+Rounded cards
+Subtle shadows
+Generous spacing
+
+Avoid:
+
+Overly flashy design
+Excessive gradients
+Excessive animation
+Huge decorative elements
+
+============================================================
+39. HEADER
+============================================================
+
+Desktop:
+
+Logo / clinic name
+
+Home
+Services
+Dental Implants
+Root Canal
+Doctor
+Reviews
+FAQs
+Contact
+
+CTA:
+
+Book Appointment
+
+Mobile:
+
+Hamburger menu
+
+CTA:
+
+Book Appointment
+
+Book Appointment → WhatsApp.
+
+============================================================
+40. CONTACT SECTION
+============================================================
+
+Heading:
+
+"Contact Oracle Dental Clinic and Implant Center"
+
+Display:
+
+Dr Prashant Kumar Vats
+
++91 7011961515
+
+WhatsApp
+
+9 AM – 9 PM
+
+KTS Complex, Jaat Chowk,
+Chipiyana Buzurg,
+Greater Noida, 201009,
+Uttar Pradesh, India
+
+Buttons:
+
+Call Now
+WhatsApp
+Book Appointment
+Get Directions
+
+============================================================
+41. FOOTER
+============================================================
+
+Include:
+
+Oracle Dental Clinic and Implant Center
+
+Dr Prashant Kumar Vats
+
+Address
+
+Phone
+
+WhatsApp
+
+9 AM – 9 PM
+
+Services
+
+Areas We Serve
+
+FAQs
+
+Privacy Policy placeholder
+
+Terms placeholder
+
+Book Appointment
+
+Copyright
+
+============================================================
+42. SECURITY
+============================================================
+
+No API keys in frontend.
+
+No secret credentials.
+
+No unnecessary backend.
+
+No unnecessary database.
+
+No unnecessary external services.
+
+============================================================
+43. GITHUB + NETLIFY
+============================================================
+
+Build as a static website.
+
+Preferred:
+
+index.html
+styles.css
+script.js
+/images/
+README.md
+
+The project must deploy directly to Netlify.
+
+It should also work on GitHub Pages.
+
+============================================================
+44. README
+============================================================
+
+Create instructions explaining:
+
+How to run locally
+
+How to upload to GitHub
+
+How to connect GitHub repository to Netlify
+
+How to change phone
+
+How to change WhatsApp
+
+How to change Google Maps
+
+How to change Google Review URL
+
+How to replace images
+
+How to update genuine testimonials
+
+How to change website URL
+
+============================================================
+45. PERFORMANCE BUDGET
+============================================================
+
+Aim for:
+
+Minimal HTML
+Minimal CSS
+Minimal JS
+Minimal network requests
+
+Avoid unnecessary dependencies.
+
+The website should be as close as possible to a lightweight static landing page.
+
+============================================================
+46. SEO CONTENT QUALITY
+============================================================
+
+All copy must be:
+
+Human-readable
+Patient-friendly
+Locally relevant
+Medically responsible
+Natural
+Unique
+
+Do not produce robotic keyword-stuffed content.
+
+Do not repeatedly write:
+
+"best dentist near me"
+
+over and over.
+
+Instead, build topical relevance around:
+
+dentist
+dental clinic
+dental implants
+root canal
+Chipiyana
+Ghaziabad
+Crossing Republik
+Gaur City
+Greater Noida West
+Dadri
+nearby dental care
+
+============================================================
+47. GOOGLE BUSINESS PROFILE SUPPORT
+============================================================
+
+The website should reinforce the clinic's Google Business Profile by maintaining consistent:
+
+Business name
+Address
+Phone
+Opening hours
+Services
+Doctor information
+Location
+Website
+
+Add prominent:
+
+Call
+WhatsApp
+Directions
+Book Appointment
+
+Use a clear Google review link.
+
+Do not create fake GBP signals.
+
+============================================================
+48. FINAL SEO AUDIT
+============================================================
+
+Before generating final code, verify:
+
+✓ dentist near me intent
+✓ best dentist near me intent
+✓ dental clinic near me intent
+✓ best dental clinic near me intent
+✓ dentist in Ghaziabad
+✓ dental clinic in Ghaziabad
+✓ dental implant near me
+✓ dental implant specialist in Ghaziabad
+✓ Chipiyana Buzurg relevance
+✓ Crossing Republik relevance
+✓ Web City relevance
+✓ Gaur City relevance
+✓ Greater Noida West relevance
+✓ Noida Extension relevance
+✓ Lal Kuan relevance
+✓ Chhapraula relevance
+✓ Dadri relevance
+✓ Greater Noida relevance
+✓ NAP consistency
+✓ Google Maps
+✓ Google reviews link
+✓ genuine testimonials
+✓ FAQ
+✓ structured data
+✓ semantic HTML
+✓ mobile SEO
+✓ GEO/AEO
+✓ no keyword stuffing
+✓ no fake reviews
+✓ no fake ratings
+✓ no fake credentials
+✓ no hidden text
+
+============================================================
+49. FINAL SPEED AUDIT
+============================================================
+
+Verify:
+
+✓ No unnecessary framework
+✓ No unnecessary libraries
+✓ No huge images
+✓ No video
+✓ No autoplay
+✓ No heavy fonts
+✓ No unnecessary Google Fonts
+✓ No render-blocking JS
+✓ Deferred JS
+✓ Lazy-loaded images
+✓ Responsive images
+✓ Minimal DOM
+✓ Minimal network requests
+✓ Lightweight Google Maps implementation
+✓ Lightweight review implementation
+✓ Mobile-first
+✓ 2G friendly
+✓ 3G friendly
+✓ Low-end Android friendly
+✓ No layout shift
+
+============================================================
+50. FINAL FUNCTIONALITY AUDIT
+============================================================
+
+Verify:
+
+✓ Call Now opens phone dialer
+✓ Floating Call button works
+✓ Floating WhatsApp button works
+✓ WhatsApp opens correctly
+✓ Every Book Appointment button opens WhatsApp
+✓ Book Appointment never opens Call Now
+✓ Appointment form works
+✓ Form generates WhatsApp message
+✓ Patient phone is included
+✓ Preferred date is included
+✓ Preferred time is included
+✓ Treatment is included
+✓ Google Maps directions work after URL is configured
+✓ Google review link works after URL is configured
+✓ Mobile navigation works
+✓ All anchor links work
+✓ Form validation works
+✓ No backend required
+
+============================================================
+51. FINAL DELIVERABLE
+============================================================
+
+Generate the COMPLETE production-ready project.
+
+Files:
+
+index.html
+styles.css
+script.js
+README.md
+
+Additional files only if genuinely necessary.
+
+Do not provide a mockup.
+
+Do not provide incomplete code.
+
+Do not provide pseudo-code.
+
+The final project must be ready for:
+
+Google AI Studio
+→ Export/download
+→ GitHub
+→ Netlify
+→ Live website
+
+PRIMARY SUCCESS CRITERIA:
+
+1. Extremely fast loading
+2. Excellent mobile experience
+3. Strong local SEO foundation
+4. Strong Google Business Profile support
+5. Strong AI/GEO/AEO structure
+6. Multiple WhatsApp appointment CTAs
+7. Floating Call + WhatsApp buttons
+8. Google Maps
+9. Genuine patient testimonials/reviews
+10. Strong relevance for Chipiyana Buzurg + surrounding areas
+11. Simple maintenance
+12. No unnecessary paid backend
+13. Excellent Core Web Vitals
+
+MOST IMPORTANT:
+
+The website must not sacrifice speed for visual effects.
+
+A patient on a low-end Android phone using slow internet should be able to quickly see:
+
+Oracle Dental Clinic and Implant Center
+
+Dr Prashant Kumar Vats
+
+Dentist / Dental Implants / Root Canal Treatment
+
+Chipiyana Buzurg, Ghaziabad
+
+9 AM – 9 PM
+
+[Book Appointment]
+[Call Now]
+[WhatsApp]
+
+and immediately take action.
+
+Build the complete website now.

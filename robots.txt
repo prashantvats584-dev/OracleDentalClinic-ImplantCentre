@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below once your final domain is live
+# Sitemap: https://your-domain.com/sitemap.xml

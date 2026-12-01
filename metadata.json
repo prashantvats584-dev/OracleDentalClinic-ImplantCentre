@@ -1,0 +1,6 @@
+{
+  "name": "Oracle Dental Clinic and Implant Center",
+  "description": "Trusted dentist and dental implant clinic in Chipiyana Buzurg, Ghaziabad. Dr Prashant Kumar Vats provides dental implants, root canal treatment, and comprehensive dental care from 9 AM to 9 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
