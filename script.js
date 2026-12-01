@@ -7,7 +7,7 @@ const CLINIC_CONFIG = {
     "Shop No. 47, KTS Complex, Jaat Chowk, Near Dolphin Public School, Chipiyana Buzurg, Ghaziabad, Uttar Pradesh 201009, India",
   openingTime: "09:00",
   closingTime: "21:00",
-  website: "REPLACE_WITH_FINAL_WEBSITE_URL",
+  website: "https://oracledentalclinicimplant-bestdentist.netlify.app/",
   mapsEmbedUrl: "REPLACE_WITH_GOOGLE_MAPS_EMBED_URL",
   mapsDirectionsUrl: "REPLACE_WITH_GOOGLE_MAPS_DIRECTIONS_URL",
   googleReviewUrl: "REPLACE_WITH_GOOGLE_REVIEW_URL"

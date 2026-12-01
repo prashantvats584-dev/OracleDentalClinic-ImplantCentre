@@ -77,7 +77,7 @@ const CLINIC_CONFIG = {
   address: "Shop No. 47, KTS Complex, Jaat Chowk, Near Dolphin Public School, Chipiyana Buzurg, Ghaziabad, Uttar Pradesh 201009, India",
   openingTime: "09:00",
   closingTime: "21:00",
-  website: "REPLACE_WITH_FINAL_WEBSITE_URL",
+  website: "https://oracledentalclinicimplant-bestdentist.netlify.app/",
   mapsEmbedUrl: "REPLACE_WITH_GOOGLE_MAPS_EMBED_URL",
   mapsDirectionsUrl: "REPLACE_WITH_GOOGLE_MAPS_DIRECTIONS_URL",
   googleReviewUrl: "REPLACE_WITH_GOOGLE_REVIEW_URL"
@@ -104,9 +104,9 @@ const CLINIC_CONFIG = {
 3. The **View All Google Reviews** button will automatically link directly to your Google Reviews page.
 
 ### How to Change Website URL
-1. Replace `"REPLACE_WITH_FINAL_WEBSITE_URL"` in `CLINIC_CONFIG.website` inside `script.js` with your live HTTPS URL (e.g. `"https://oracledentalclinic.in"`).
-2. Update `<loc>https://REPLACE_WITH_FINAL_WEBSITE_URL/</loc>` inside `sitemap.xml`.
-3. Uncomment and update the `Sitemap:` line inside `robots.txt`.
+1. Update `CLINIC_CONFIG.website` inside `script.js` if moving to a custom domain (currently `https://oracledentalclinicimplant-bestdentist.netlify.app/`).
+2. Update `<loc>` inside `sitemap.xml` and `public/sitemap.xml` to match.
+3. Update the `Sitemap:` line inside `robots.txt`.
 
 ---
 

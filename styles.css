@@ -890,8 +890,26 @@ p {
   margin-bottom: 1.25rem;
 }
 
+.service-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+}
+
 .service-cta {
   align-self: flex-start;
+}
+
+.service-detail-link {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-teal-hover);
+  text-decoration: none;
+}
+
+.service-detail-link:hover {
+  text-decoration: underline;
 }
 
 /* Split Layouts */
